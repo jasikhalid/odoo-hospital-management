@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="parent_menu"  name="HM"/>
+    <menuitem id="menu_id" name="Appointment" parent="parent_menu" action="record_action_hospital_appointment"/>
+    <menuitem id="menu_id_2" name="Patient" parent="parent_menu" action="record_action_hospital_patient"/>
+    <menuitem id="menu_id_4" name="Department" parent="parent_menu" action="record_action_hospital_department"/>
+</odoo>
